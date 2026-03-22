@@ -1,0 +1,4 @@
+Groupby splits data into groups and applies aggregation.
+
+Example:
+df.groupby("category").sum()

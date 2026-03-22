@@ -1,0 +1,5 @@
+Pandas is a Python library for data manipulation.
+
+Main structures:
+- Series
+- DataFrame

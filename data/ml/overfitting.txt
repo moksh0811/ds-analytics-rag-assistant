@@ -1,0 +1,3 @@
+Overfitting = model learns noise.
+
+Performs poorly on new data.

@@ -1,0 +1,4 @@
+Uses labeled data.
+
+Examples:
+classification, regression

@@ -1,0 +1,4 @@
+Joins combine tables.
+
+Types:
+INNER, LEFT, RIGHT, FULL

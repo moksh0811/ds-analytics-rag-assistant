@@ -1,0 +1,6 @@
+Missing values occur when data is not available.
+
+Handling methods:
+- drop rows
+- fill with mean/median
+- forward fill

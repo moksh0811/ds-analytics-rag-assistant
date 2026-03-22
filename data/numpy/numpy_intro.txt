@@ -1,0 +1,3 @@
+NumPy is used for numerical computing.
+
+Provides fast array operations.

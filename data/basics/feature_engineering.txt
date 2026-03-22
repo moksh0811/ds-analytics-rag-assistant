@@ -1,0 +1,6 @@
+Feature engineering creates new features from existing data.
+
+Examples:
+- extracting date parts
+- encoding categories
+- scaling values

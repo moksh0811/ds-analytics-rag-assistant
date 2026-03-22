@@ -1,0 +1,3 @@
+EDA in real projects:
+- check missing values
+- detect outliers

@@ -1,0 +1,5 @@
+Divides customers into groups.
+
+Techniques:
+- clustering
+- RFM analysis

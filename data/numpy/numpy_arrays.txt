@@ -1,0 +1,3 @@
+Arrays store multiple values efficiently.
+
+They support vectorized operations.

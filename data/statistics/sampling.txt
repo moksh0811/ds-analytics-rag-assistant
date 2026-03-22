@@ -1,0 +1,4 @@
+Sampling selects subset from population.
+
+Types:
+random, stratified

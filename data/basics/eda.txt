@@ -1,0 +1,10 @@
+Exploratory Data Analysis (EDA) is the process of analyzing datasets
+to summarize their main characteristics using statistical methods and visualization.
+
+Common techniques:
+- histograms
+- scatter plots
+- box plots
+- correlation analysis
+
+EDA helps detect patterns, trends, and anomalies.

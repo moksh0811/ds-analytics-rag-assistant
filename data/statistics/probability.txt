@@ -1,0 +1,1 @@
+Probability measures likelihood (0 to 1).

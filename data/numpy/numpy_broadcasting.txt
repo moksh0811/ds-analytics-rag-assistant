@@ -1,0 +1,1 @@
+Broadcasting allows operations on different-shaped arrays.

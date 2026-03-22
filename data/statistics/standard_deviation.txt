@@ -1,0 +1,1 @@
+Standard deviation measures spread of data.

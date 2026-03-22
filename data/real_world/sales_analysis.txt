@@ -1,0 +1,5 @@
+Sales analysis examines revenue trends.
+
+Metrics:
+- total sales
+- profit margin

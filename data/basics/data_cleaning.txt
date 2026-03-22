@@ -1,0 +1,8 @@
+Data cleaning involves fixing or removing incorrect or missing data.
+
+Steps:
+- handle missing values
+- remove duplicates
+- correct data types
+
+Clean data improves analysis quality.

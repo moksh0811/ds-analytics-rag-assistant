@@ -1,0 +1,3 @@
+Mean = average  
+Median = middle value  
+Mode = most frequent

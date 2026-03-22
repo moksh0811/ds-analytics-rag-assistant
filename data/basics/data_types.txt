@@ -1,0 +1,7 @@
+Data types define the nature of data.
+
+Types:
+- numerical
+- categorical
+- boolean
+- datetime

@@ -1,0 +1,4 @@
+Finds patterns in unlabeled data.
+
+Examples:
+clustering

@@ -1,0 +1,4 @@
+SQL is used to manage databases.
+
+Commands:
+SELECT, INSERT, UPDATE, DELETE

@@ -1,0 +1,1 @@
+DataFrame is a 2D table-like structure with rows and columns.

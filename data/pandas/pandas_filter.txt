@@ -1,0 +1,4 @@
+Filtering selects rows based on conditions.
+
+Example:
+df[df["age"] > 25]
