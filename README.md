@@ -123,10 +123,4 @@ The dataset consists of around 30–35 small text files covering:
 
 ---
 
-## 📌 Final Thoughts
-
-This project helped me understand how modern AI assistants are built using a combination of retrieval systems and language models. It’s a simple but practical step towards building more reliable AI applications.
-
----
-
 
