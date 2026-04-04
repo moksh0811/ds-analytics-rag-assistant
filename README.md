@@ -85,13 +85,17 @@ The dataset consists of around 30–35 small text files covering:
 ## ▶️ How to Run
 
 1. Install dependencies
+   
    pip install -r requirements.txt
 
-2. Add your API key
+3. Add your API key
+   
    Create a `.env` file:
+   
    GROQ_API_KEY=your_key_here
 
-3. Run the app
+5. Run the app
+   
    streamlit run app/streamlit_app.py
 
 ---
